@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover London | Your Guide to London's Best Attractions</title>
+  <meta name="description" content="Discover London is a city guide for tourists. Discover London’s landmarks, museums, parks, food markets and shopping destinations, and save your favourites.">
+  <meta name="author" content="Pannah">
+  <meta name="theme-color" content="#012169">
+  <!-- Open Graph tags: control how the page looks when shared on social media -->
+  <meta property="og:title" content="Discover London | Your Guide to London's Best Attractions">
+  <meta property="og:description" content="Discover London is a city guide for tourists. Discover London’s landmarks, museums, parks, food markets and shopping destinations, and save your favourites.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="media/images/london-hero.webp">
+  <meta property="og:locale" content="en_GB">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23c8102e'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EDL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="Discover London home">
+        <span class="logo_mark" aria-hidden="true">DL</span>
+        DISCOVER LONDON
+      </a>
+      <button class="menu_toggle" id="menu_toggle" type="button" aria-expanded="false" aria-controls="main_menu">
+        <span></span><span></span><span></span>
+        <span class="visually_hidden">Menu</span>
+      </button>
+      <ul class="nav_menu" id="main_menu">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="about.html">About London</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favourites.html">My Places <span class="fav_count">0</span><span class="visually_hidden"> saved</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Split hero: introduction on the left, London photograph on the right -->
+    <section class="hero" aria-labelledby="hero_title">
+      <div class="hero_content">
+        <h1 id="hero_title">London</h1>
+        <p>Greater London is a vibrant and diverse region filled with iconic landmarks, historic attractions, beautiful parks, and exciting cultural experiences. From the bustling streets of Central London to charming neighbourhoods and scenic riverside views, it offers something for every visitor. Explore world-famous attractions, enjoy delicious food, discover unique shopping destinations, and experience the unforgettable charm of London.</p>
+        <div class="hero_buttons">
+          <a class="btn btn_primary" href="attractions.html">Explore Attractions</a>
+          <a class="btn btn_light" href="about.html">About London</a>
+        </div>
+      </div>
+      <img class="hero_image" src="media/images/london-hero.webp" alt="Big Ben, the Houses of Parliament and Westminster Bridge beside the River Thames" width="1000" height="667" fetchpriority="high">
+    </section>
+
+    <!-- Quick facts -->
+    <section class="section section_light" aria-labelledby="facts_title">
+      <div class="container">
+        <h2 id="facts_title" class="section_heading">London at a Glance</h2>
+        <ul class="quick_facts">
+          <li><strong>2,000</strong> years of history</li>
+          <li><strong>8</strong> Royal Parks</li>
+          <li><strong>4</strong> UNESCO World Heritage Sites</li>
+          <li><strong>Free</strong> entry to many museums</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Featured attractions (cards added by script.js) -->
+    <section class="section" aria-labelledby="featured_title">
+      <div class="container">
+        <div class="section_heading">
+          <h2 id="featured_title">Featured Attractions</h2>
+          <p>Three must-see sights for your first visit.</p>
+        </div>
+        <div class="card_grid" id="featured_grid">
+          <noscript><p class="empty_state">Please turn on JavaScript to see the attractions.</p></noscript>
+        </div>
+        <p class="center"><a class="btn btn_outline" href="attractions.html">See all attractions</a></p>
+      </div>
+    </section>
+
+    <!-- Food and shopping markets (cards added by script.js) -->
+    <section class="section section_light" aria-labelledby="markets_title">
+      <div class="container">
+        <div class="section_heading">
+          <h2 id="markets_title">Food &amp; Shopping Markets</h2>
+          <p>London’s markets and restaurants celebrate food cultures from around the world, including Chinese, Malaysian, Lebanese and other Asian cuisines. Browse independent shops and find unique gifts from local traders.</p>
+        </div>
+        <div class="card_grid market_grid" id="markets_grid">
+          <noscript><p class="empty_state">Please turn on JavaScript to see the markets.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="cta" aria-labelledby="cta_title">
+      <div class="container">
+        <h2 id="cta_title">Build Your Own London List</h2>
+        <p>Tap "Add to Favourites" on any attraction and find it again in My Places.</p>
+        <a class="btn btn_primary" href="favourites.html">Go to My Places</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site_footer">
+    <div class="container">
+      <ul class="footer_links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="about.html">About London</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favourites.html">My Places</a></li>
+      </ul>
+      <p>&copy; <span id="year">2026</span> Discover London. Student project for CPU4104 Web Development.</p>
+      <p class="visit_counter">Pages viewed on this device: <span id="visit_count">0</span></p>
+    </div>
+  </footer>
+
+  <!-- Status message for favourites; aria-live makes screen readers announce it -->
+  <div id="status_message" role="status" aria-live="polite"></div>
+</body>
+</html>

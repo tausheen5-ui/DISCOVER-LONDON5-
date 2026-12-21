@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attractions | Discover London</title>
+  <meta name="description" content="Browse London attractions. Search and filter landmarks, museums, parks, historic sites, food markets and shopping markets, and save them to My Places.">
+  <meta name="author" content="Pannah">
+  <meta name="theme-color" content="#012169">
+  <!-- Open Graph tags: control how the page looks when shared on social media -->
+  <meta property="og:title" content="Attractions | Discover London">
+  <meta property="og:description" content="Browse London attractions. Search and filter landmarks, museums, parks, historic sites, food markets and shopping markets, and save them to My Places.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="media/images/london-hero.webp">
+  <meta property="og:locale" content="en_GB">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23c8102e'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EDL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="attractions">
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="Discover London home">
+        <span class="logo_mark" aria-hidden="true">DL</span>
+        DISCOVER LONDON
+      </a>
+      <button class="menu_toggle" id="menu_toggle" type="button" aria-expanded="false" aria-controls="main_menu">
+        <span></span><span></span><span></span>
+        <span class="visually_hidden">Menu</span>
+      </button>
+      <ul class="nav_menu" id="main_menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html" aria-current="page">Attractions</a></li>
+        <li><a href="about.html">About London</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favourites.html">My Places <span class="fav_count">0</span><span class="visually_hidden"> saved</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page_banner">
+      <div class="container">
+        <h1>London Attractions</h1>
+        <p>Search by name or keyword, filter by category and open the details for opening tips and the nearest Tube station.</p>
+      </div>
+    </section>
+
+    <section class="section section_light" aria-label="Attraction list">
+      <div class="container">
+        <!-- Search and category filter -->
+        <div class="toolbar">
+          <div>
+            <label for="search_input">Search attractions</label>
+            <input type="search" id="search_input" placeholder="e.g. bridge, market, museum" autocomplete="off">
+          </div>
+          <fieldset class="filter_group">
+            <legend>Filter by category</legend>
+            <button type="button" class="filter_btn" data-category="all" aria-pressed="true">All</button>
+            <button type="button" class="filter_btn" data-category="landmark" aria-pressed="false">Landmarks</button>
+            <button type="button" class="filter_btn" data-category="museum" aria-pressed="false">Museums</button>
+            <button type="button" class="filter_btn" data-category="historic" aria-pressed="false">Historic</button>
+            <button type="button" class="filter_btn" data-category="park" aria-pressed="false">Parks</button>
+            <button type="button" class="filter_btn" data-category="food" aria-pressed="false">Food Markets</button>
+            <button type="button" class="filter_btn" data-category="shopping" aria-pressed="false">Shopping Markets</button>
+          </fieldset>
+        </div>
+
+        <h2 class="visually_hidden">All attractions</h2>
+        <p class="results_count" id="results_count" aria-live="polite">Showing all attractions</p>
+
+        <!-- Attraction cards (added by script.js from the data list) -->
+        <div class="card_grid" id="attractions_grid">
+          <noscript><p class="empty_state">Please turn on JavaScript to see the attractions.</p></noscript>
+        </div>
+
+        <div class="empty_state" id="no_results" hidden>
+          <p>No attractions match your search. Try another word or choose "All".</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site_footer">
+    <div class="container">
+      <ul class="footer_links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="about.html">About London</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favourites.html">My Places</a></li>
+      </ul>
+      <p>&copy; <span id="year">2026</span> Discover London. Student project for CPU4104 Web Development.</p>
+      <p class="visit_counter">Pages viewed on this device: <span id="visit_count">0</span></p>
+    </div>
+  </footer>
+
+  <!-- Status message for favourites; aria-live makes screen readers announce it -->
+  <div id="status_message" role="status" aria-live="polite"></div>
+</body>
+</html>

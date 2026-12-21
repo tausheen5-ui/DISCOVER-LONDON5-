@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About London | Discover London</title>
+  <meta name="description" content="Learn about London's history, what makes the city distinctive and useful tips for visitors.">
+  <meta name="author" content="Pannah">
+  <meta name="theme-color" content="#012169">
+  <!-- Open Graph tags: control how the page looks when shared on social media -->
+  <meta property="og:title" content="About London | Discover London">
+  <meta property="og:description" content="Learn about London's history, what makes the city distinctive and useful tips for visitors.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="media/images/london-hero.webp">
+  <meta property="og:locale" content="en_GB">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23c8102e'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EDL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="about">
+  <a class="skip_link" href="#main">Skip to main content</a>
+
+  <header class="site_header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="Discover London home">
+        <span class="logo_mark" aria-hidden="true">DL</span>
+        DISCOVER LONDON
+      </a>
+      <button class="menu_toggle" id="menu_toggle" type="button" aria-expanded="false" aria-controls="main_menu">
+        <span></span><span></span><span></span>
+        <span class="visually_hidden">Menu</span>
+      </button>
+      <ul class="nav_menu" id="main_menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="about.html" aria-current="page">About London</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favourites.html">My Places <span class="fav_count">0</span><span class="visually_hidden"> saved</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page_banner">
+      <div class="container">
+        <h1>About London</h1>
+        <p>The capital of England and the United Kingdom, and one of the most visited cities in the world.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about_intro">
+        <div>
+          <h2>A City of Old and New</h2>
+          <p>London was founded by the Romans almost 2,000 years ago as Londinium, on the banks of the River Thames. Today it is a global city where medieval churches stand next to glass skyscrapers.</p>
+          <p>Visitors come for its royal history, its free national museums, its theatres in the West End and its many parks. More than 300 languages are spoken here, which makes London one of the most diverse cities on Earth.</p>
+        </div>
+        <img src="media/images/london-skyline.webp" alt="The London skyline along the River Thames" width="740" height="309" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section section_light" aria-labelledby="distinct_title">
+      <div class="container">
+        <h2 id="distinct_title" class="section_heading">What Makes London Distinctive</h2>
+        <ul class="feature_list">
+          <li>
+            <h3>Royal Heritage</h3>
+            <p>Palaces, ceremonies and the Crown Jewels connect the city to more than a thousand years of monarchy.</p>
+          </li>
+          <li>
+            <h3>Free Museums</h3>
+            <p>Many national museums, including the British Museum, have free entry to their main collections.</p>
+          </li>
+          <li>
+            <h3>Green Spaces</h3>
+            <p>Eight Royal Parks, such as Hyde Park and Regent's Park, give the city large areas of open green space.</p>
+          </li>
+          <li>
+            <h3>The River Thames</h3>
+            <p>The river links many famous sights, from Westminster to Tower Bridge, and riverboats run along it.</p>
+          </li>
+          <li>
+            <h3>Food from Everywhere</h3>
+            <p>Food markets and restaurants serve dishes from around the world, alongside British classics. Explore <a href="attractions.html#borough-market">Borough Market</a> for international street food and <a href="attractions.html#covent-garden-market">Covent Garden Market</a> for crafts, shopping and cafés.</p>
+          </li>
+          <li>
+            <h3>Easy to Get Around</h3>
+            <p>The Underground, known as the Tube, and red buses reach every part of the city.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Show / hide travel tips (DOM events in script.js) -->
+    <section class="section" aria-labelledby="tips_title">
+      <div class="container">
+        <h2 id="tips_title" class="section_heading">Useful Visitor Information</h2>
+
+        <div class="info_item">
+          <h3><button type="button" class="info_toggle" aria-expanded="false" aria-controls="tip_transport">Getting around</button></h3>
+          <div class="info_panel" id="tip_transport" hidden>
+            <p>Tap in and out on the Tube and buses with a contactless bank card or an Oyster card. Daily fares are capped, so you never pay more than the daily limit.</p>
+          </div>
+        </div>
+
+        <div class="info_item">
+          <h3><button type="button" class="info_toggle" aria-expanded="false" aria-controls="tip_weather">Weather and what to pack</button></h3>
+          <div class="info_panel" id="tip_weather" hidden>
+            <p>London weather changes quickly. Bring a light waterproof jacket or umbrella in every season, and comfortable shoes for walking.</p>
+          </div>
+        </div>
+
+        <div class="info_item">
+          <h3><button type="button" class="info_toggle" aria-expanded="false" aria-controls="tip_money">Money and tipping</button></h3>
+          <div class="info_panel" id="tip_money" hidden>
+            <p>The currency is the pound sterling (&pound;). Cards are accepted almost everywhere. In restaurants a service charge of around 12.5% is often added to the bill.</p>
+          </div>
+        </div>
+
+        <div class="info_item">
+          <h3><button type="button" class="info_toggle" aria-expanded="false" aria-controls="tip_safety">Safety and emergencies</button></h3>
+          <div class="info_panel" id="tip_safety" hidden>
+            <p>Call 999 in an emergency. Keep phones and bags close in busy areas, and stand on the right on escalators.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site_footer">
+    <div class="container">
+      <ul class="footer_links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="about.html">About London</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favourites.html">My Places</a></li>
+      </ul>
+      <p>&copy; <span id="year">2026</span> Discover London. Student project for CPU4104 Web Development.</p>
+      <p class="visit_counter">Pages viewed on this device: <span id="visit_count">0</span></p>
+    </div>
+  </footer>
+
+  <!-- Status message for favourites; aria-live makes screen readers announce it -->
+  <div id="status_message" role="status" aria-live="polite"></div>
+</body>
+</html>
